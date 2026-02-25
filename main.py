@@ -11,7 +11,7 @@ dp = Dispatcher()
 @dp.message(CommandStart())
 async def start(message: Message):
     markup = ReplyKeyboardMarkup(keyboard=[
-        [KeyboardButton(text='Открыть страницу магазина', web_app=WebAppInfo(url='https://kirill-ux23.github.io/firstshop/'))]
+        [KeyboardButton(text='Открыть страницу магазина', web_app=WebAppInfo(url='https://kirill-ux23.github.io/firstshop/?v=1.1'))]
 
     ],
         resize_keyboard=True
